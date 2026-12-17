@@ -1,24 +1,25 @@
-# NFMS ky — artist website starter
+# NFMS ky — Official Website
 
-This is a responsive, editable website foundation for NFMS ky.
+The NFMS ky website is a responsive, multi-page artist and creative portfolio site.
 
-## Visual direction
-- Denim blue, burnt copper, aged ivory, midnight slate
-- Graffiti-inspired display type with clean editorial supporting type
-- "BECOMING NFMS" / "DIRT TO DESTINY"
-- Music-first positioning, with film/acting and modeling as extensions
+## Pages
+- `index.html` — homepage and featured release countdown
+- `music/index.html` — music and release information
+- `acting/index.html` — acting profile and verified experience
+- `modeling/index.html` — modeling and editorial portfolio
+- `story/index.html` — Becoming NFMS, organized into five chapters
+- `contact/index.html` — professional inquiry information
 
-## Files
-- `index.html` — page content and section structure
-- `style.css` — visual design, typography, responsive layout
-- `script.js` — mobile navigation and footer year
-- `assets/` — add the approved logo, portraits, artwork, and media here
+## Design system
+- Denim blue: `#416987`
+- Burnt copper: `#B66D4C`
+- Aged ivory: `#D9D0C1`
+- Midnight slate: `#17232D`
 
-## Replace the temporary image areas
-The homepage portrait and modeling portfolio are currently designed placeholders, not real photographs. Replace those blocks with your approved images when ready. Do not replace or redraw the primary NFMS ky logo; add the original logo asset once available.
+The site uses the NFMS ky text wordmark. Approved photography, official release artwork, and confirmed contact/social links can be added as they are supplied. Temporary portfolio areas are placeholders and should not be represented as actual photographs or credits.
 
-## Music updates
-The music section is intentionally in a "New Music Coming Soon" state. When releases are ready, replace the feature copy and add release artwork, track details, and official streaming/video links. No distributor-specific integration is required.
+## Release countdown
+The countdown targets January 1, 2027 at 12:00 AM Eastern Time (`2027-01-01T05:00:00.000Z`).
 
-## Publish
-Upload the contents of this folder to the root of your GitHub repository. Enable GitHub Pages from the repository's Settings → Pages, selecting the `main` branch and `/ (root)` folder.
+## Publishing
+GitHub Pages is configured to build from the repository's `main` branch. Shared styling is in `site.css`; navigation and countdown behavior are in `script.js`.
