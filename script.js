@@ -1,15 +1,1 @@
-const toggle = document.querySelector(".menu-toggle");
-const nav = document.querySelector(".main-nav");
-if (toggle && nav) {
-  toggle.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.querySelector("span").textContent = open ? "－" : "＋";
-  });
-  nav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-    nav.classList.remove("open");
-    toggle.setAttribute("aria-expanded", "false");
-    toggle.querySelector("span").textContent = "＋";
-  }));
-}
-document.getElementById("year").textContent = new Date().getFullYear();
+const toggle=document.querySelector(".menu-toggle");const nav=document.querySelector(".main-nav");if(toggle&&nav){toggle.addEventListener("click",()=>{const open=nav.classList.toggle("open");toggle.setAttribute("aria-expanded",String(open));toggle.querySelector("span").textContent=open?"－":"＋"});nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");toggle.setAttribute("aria-expanded","false");toggle.querySelector("span").textContent="＋"}))}const year=document.getElementById("year");if(year)year.textContent=new Date().getFullYear();const clock=document.querySelector("[data-countdown]");if(clock){const target=new Date(clock.dataset.countdown).getTime();const update=()=>{let diff=Math.max(0,target-Date.now());const values={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};Object.entries(values).forEach(([key,value])=>{const el=clock.querySelector("[data-"+key+"]");if(el)el.textContent=String(value).padStart(2,"0")});if(diff===0)clock.setAttribute("aria-label","The release countdown has ended")};update();setInterval(update,1000)}
